@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sasurie College Timetable</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg,#dbeafe,#ede9fe,#f8fafc);
+    min-height: 100vh;
+    padding: 25px 12px;
+    color: #1e293b;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px #0002;
+}
+
+.header {
+    background: linear-gradient(120deg,#111c4e,#4338ca);
+    color: white;
+    text-align: center;
+    padding: 38px 15px;
+}
+
+.header h1 {
+    font-size: 27px;
+    letter-spacing: 1px;
+}
+
+.header h2 {
+    font-size: 21px;
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+.header p {
+    margin-top: 12px;
+    color: #c7d2fe;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.content {
+    padding: 25px;
+}
+
+.section-title {
+    text-align: center;
+    color: #312e81;
+    margin-bottom: 22px;
+    font-size: 22px;
+}
+
+.table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 12px;
+}
+
+table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background: #312e81;
+    color: white;
+    padding: 17px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 18px 12px;
+    border: 1px solid #e2e8f0;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.day {
+    background: #e0e7ff;
+    color: #312e81;
+}
+
+.os { background: #dbeafe; }
+.tm { background: #fef3c7; }
+.eng { background: #dcfce7; }
+.web { background: #fce7f3; }
+.lin { background: #ede9fe; }
+.iot { background: #cffafe; }
+.lab { background: #ffedd5; }
+
+.break {
+    background: #475569;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.lunch {
+    background: #0f766e;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.value-course {
+    margin-top: 30px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    background: linear-gradient(120deg,#312e81,#6366f1);
+    color: white;
+}
+
+.value-course h3 {
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.value-course p {
+    color: #e0e7ff;
+}
+
+.legend {
+    margin-top: 35px;
+}
+
+.legend h3 {
+    text-align: center;
+    color: #312e81;
+    margin-bottom: 18px;
+}
+
+.legend-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 12px;
+}
+
+.item {
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* CREATOR SECTION */
+
+.creator {
+    margin-top: 35px;
+    padding: 25px 15px;
+    text-align: center;
+    background: linear-gradient(120deg,#0f172a,#312e81);
+    color: white;
+    border-radius: 15px;
+}
+
+.creator .tag {
+    font-size: 10px;
+    color: #a5b4fc;
+    letter-spacing: 4px;
+    margin-bottom: 10px;
+}
+
+.creator h2 {
+    font-size: 25px;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.creator .line {
+    width: 65px;
+    height: 3px;
+    background: #818cf8;
+    margin: 13px auto;
+    border-radius: 10px;
+}
+
+.creator p {
+    font-size: 12px;
+    color: #c7d2fe;
+    letter-spacing: 1px;
+}
+
+.footer {
+    background: #111c4e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media(max-width:600px) {
+    body { padding: 10px; }
+    .header h1 { font-size: 20px; }
+    .header h2 { font-size: 16px; }
+    .content { padding: 15px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>SASURIE COLLEGE OF ARTS AND SCIENCE</h1>
+    <h2>II B.Sc INFORMATION TECHNOLOGY</h2>
+    <p>WEEKLY CLASS TIME TABLE</p>
+</div>
+
+<div class="content">
+
+<h3 class="section-title">CLASS SCHEDULE</h3>
+
+<div class="table-scroll">
+<table>
+
+<tr>
+<th>DAY</th>
+<th>HOUR 1</th>
+<th>HOUR 2</th>
+<th>INTERVAL</th>
+<th>HOUR 3</th>
+<th>HOUR 4</th>
+<th>LUNCH</th>
+<th>HOUR 5</th>
+<th>HOUR 6</th>
+</tr>
+
+<tr>
+<td class="day">MON</td>
+<td class="os">OS</td>
+<td class="tm">TM</td>
+<td class="break" rowspan="5">SHORT<br>BREAK</td>
+<td class="eng">ENGLISH</td>
+<td class="lab">WEB APPLICATION LAB</td>
+<td class="lunch" rowspan="5">LUNCH<br>BREAK</td>
+<td class="lin">LINUX</td>
+<td class="iot">IoT</td>
+</tr>
+
+<tr>
+<td class="day">TUE</td>
+<td class="tm">TM</td>
+<td class="os">OS</td>
+<td class="eng">ENGLISH</td>
+<td class="lab">WEB APPLICATION LAB</td>
+<td class="lab">WEB APPLICATION LAB</td>
+<td class="lab">WEB APPLICATION LAB</td>
+</tr>
+
+<tr>
+<td class="day">WED</td>
+<td class="lab">LINUX LAB</td>
+<td class="lab">LINUX LAB</td>
+<td class="lin">LINUX</td>
+<td class="iot">IoT</td>
+<td class="tm">TAMIL</td>
+<td class="iot">IoT</td>
+</tr>
+
+<tr>
+<td class="day">THU</td>
+<td class="os">OS</td>
+<td class="lin">LINUX</td>
+<td class="iot">IoT</td>
+<td class="web">WEB</td>
+<td class="eng">ENGLISH</td>
+<td class="tm">TAMIL</td>
+</tr>
+
+<tr>
+<td class="day">FRI</td>
+<td class="eng">ENGLISH</td>
+<td class="os">OS</td>
+<td class="tm">TAMIL</td>
+<td class="web">WEB</td>
+<td class="iot">IoT</td>
+<td class="tm">TAMIL</td>
+</tr>
+
+</table>
+</div>
+
+<div class="value-course">
+    <h3>VALUE ADDED COURSE</h3>
+    <p>After Completion of 6th Hour</p>
+</div>
+
+<div class="legend">
+<h3>SUBJECT DETAILS</h3>
+
+<div class="legend-grid">
+<div class="item os">OS - Operating System</div>
+<div class="item tm">TM - Tamil</div>
+<div class="item eng">ENGLISH</div>
+<div class="item web">WEB - Web Technology</div>
+<div class="item lin">LINUX</div>
+<div class="item iot">IoT - Internet of Things</div>
+<div class="item lab">WEB APPLICATION LAB</div>
+<div class="item lab">LINUX LAB</div>
+</div>
+</div>
+
+<div class="creator">
+    <div class="tag">A CREATIVE DIGITAL DESIGN</div>
+    <h2>S. RAHUL</h2>
+    <div class="line"></div>
+    <p>DESIGNED & DEVELOPED BY</p>
+    <p>II B.Sc INFORMATION TECHNOLOGY</p>
+</div>
+
+</div>
+
+<div class="footer">
+SASURIE COLLEGE OF ARTS AND SCIENCE
+</div>
+
+</div>
+
+</body>
+</html>
+
+)
